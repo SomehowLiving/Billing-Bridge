@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.turbo
+.DS_Store
+.env
+.env.local
+coverage
+.next
+stripe-migration-main
+Stripe-Account-Migration-main
+friendly-stripe-sync-main
+csv-to-github-main
+clearpass-csv2api-master
+docs
